@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 10</title>
+    <style>
+        .contenedor{
+            background-color: rgb(255, 95, 180);
+            border-radius: 30px;
+            text-align: center;
+            margin-top: 400px;
+            margin-left: 1120px;
+            margin-right: 1120px;
+            
+        }
+        .caminata{
+            margin-left: 80px;
+            margin-right: 80px;
+            width: 150px;
+            height: 350px;
+            background: url("mariwalk.png") repeat-x;
+            background-size: 950px 300px;
+            animation: caminata 1s steps(4) infinite;
+                   
+        }
+        @keyframes caminata{
+            from{
+                background-position: 24px;
+            }
+            to{
+                background-position: -1010px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <div class="caminata"></div>
+    </div>
+</body>
+</html>
